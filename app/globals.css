@@ -43,3 +43,9 @@
     --footer-safe-area: calc(var(--inset) * 2 + 1.5rem + theme('spacing.9'));
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 240 2% 8%;
+  }
+}
