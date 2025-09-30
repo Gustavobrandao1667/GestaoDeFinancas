@@ -58,3 +58,8 @@
   50% {
     opacity: 1;
   }
+  100% {
+    transform: translateX(200%);
+    opacity: 0;
+  }
+}
