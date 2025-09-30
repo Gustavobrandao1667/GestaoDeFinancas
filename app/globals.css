@@ -1,3 +1,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    /* Controls page background */
+    --background: 0 0% 100%;
+    /* Controls text color */
+    --foreground: 0 0% 98%;
+    /* Controls button color */
+    --primary: 0 0% 98%;
+    /* Controls filled button text color */
+    --primary-foreground: 0 0% 9%;
